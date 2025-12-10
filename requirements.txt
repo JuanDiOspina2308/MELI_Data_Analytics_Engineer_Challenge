@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+xgboost
+jupyter
+ipywidgets
+
+# Install PyTorch CPU
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+
+sentence-transformers
+
+ipykernel
